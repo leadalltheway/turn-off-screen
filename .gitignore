@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# OS / editor
+.vscode/
+.idea/
+*.swp
+
+# Local verification artifacts (contain machine-specific paths)
+tools/verify_*.ps1
+
+# Build intermediate directory (the zip is the deliverable)
+dist/TurnOffScreen-v1.0/
