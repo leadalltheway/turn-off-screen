@@ -4,6 +4,13 @@
 
 **零后台进程、零网络请求、零注册表写入。** 全部代码就是几行 PowerShell，任何人 30 秒就能读完并确认它做了什么、没做什么。
 
+## 仓库地址
+
+- Gitee（国内推荐）：https://gitee.com/leadalltheway/turn-off-screen
+- GitHub：https://github.com/leadalltheway/turn-off-screen
+
+两处内容一致，MIT 协议开源。
+
 ## 它能做什么
 
 | 功能 | 说明 |
